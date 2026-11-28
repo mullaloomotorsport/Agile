@@ -75,6 +75,7 @@ flowchart LR
 
 | Document | Contents |
 |---|---|
+| [User manual](USER_MANUAL.md) | Installation, first power-up, the display, the web interface, logs, firmware updates, troubleshooting |
 | [Interface](INTERFACE.md) | WebSocket and HTTP API for pit wall clients |
 | [Changelog](CHANGELOG.md) | Firmware and board changes |
 
